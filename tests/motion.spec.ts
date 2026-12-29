@@ -222,3 +222,28 @@ test("a loading bar shows only while a page is slow", async ({ page }) => {
   await expect(page).toHaveURL("/");
   await expect(page.locator("[data-loading-bar]")).toHaveCount(0);
 });
+
+test("the home icons draw themselves the first time and on refresh, not on every return", async ({ page, isMobile }) => {
+  test.skip(isMobile, "Uses the wide menu");
+  await page.addInitScript(() => {
+    const counter = window as unknown as { drawn: number };
+    counter.drawn = 0;
+    document.addEventListener("animationend", (event) => event.animationName === "draw" && counter.drawn++, true);
+  });
+  const drawn = () => page.evaluate(() => (window as unknown as { drawn: number }).drawn);
+  const menu = page.getByRole("navigation", { name: "Main" });
+
+  await page.goto("/about");
+  await menu.getByRole("link", { name: "Industries" }).click();
+  await expect.poll(drawn).toBe(10);
+
+  await menu.getByRole("link", { name: "About" }).click();
+  await expect(page).toHaveURL(/about/);
+  await menu.getByRole("link", { name: "Industries" }).click();
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("250");
+  await page.waitForTimeout(1400);
+  expect(await drawn()).toBe(10);
+
+  await page.reload();
+  await expect.poll(drawn).toBe(10);
+});

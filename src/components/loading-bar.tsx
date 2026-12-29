@@ -1,7 +1,7 @@
 "use client";
 
 import { usePathname } from "next/navigation";
-import { useEffect, useState } from "react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 
 const showAfter = 150;
 const giveUpAfter = 20000;
@@ -25,6 +25,13 @@ function nextPath(event: MouseEvent | SubmitEvent) {
 export function LoadingBar() {
   const pathname = usePathname();
   const [leaving, setLeaving] = useState<string | null>(null);
+  const lastPath = useRef(pathname);
+
+  // Once someone has left the home page, its icons no longer draw themselves. See globals.css.
+  useLayoutEffect(() => {
+    if (lastPath.current === "/" && pathname !== "/") document.documentElement.dataset.seenHome = "";
+    lastPath.current = pathname;
+  }, [pathname]);
 
   useEffect(() => {
     let timer: ReturnType<typeof setTimeout> | undefined;

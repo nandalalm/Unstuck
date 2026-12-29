@@ -581,6 +581,16 @@ dialog::backdrop {
 }
 
 @media (prefers-reduced-motion: no-preference) {
+  /* The home page arrives softly. The header above it stays still. */
+  .fade-in {
+    animation: fade-in 450ms ease-out both;
+  }
+
+  /* The first time the home page opens, and on a refresh, the ten industry icons draw themselves, one just after another. */
+  html:not([data-seen-home]) .draw-icon path {
+    animation: draw 650ms calc(120ms + var(--turn) * 45ms) ease-in-out backwards;
+  }
+
   html {
     scroll-behavior: smooth;
   }
@@ -638,6 +648,24 @@ dialog::backdrop {
   }
   to {
     scale: 0.92 1;
+  }
+}
+
+/* Each path has a length of 1. The dashes are gone at the end, so the finished icon is untouched. */
+@keyframes draw {
+  from {
+    stroke-dasharray: 1 1.1;
+    stroke-dashoffset: 1.05;
+  }
+  to {
+    stroke-dasharray: 1 1.1;
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
   }
 }
 

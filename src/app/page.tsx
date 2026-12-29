@@ -4,7 +4,7 @@ import { homeCopy } from "@/content/copy";
 
 export default function HomePage() {
   return (
-    <>
+    <div className="fade-in">
       <div className="page pt-7 lg:pt-12">
         <h1 className="max-w-[32ch] text-4xl">{meta.title}</h1>
       </div>
@@ -17,6 +17,6 @@ export default function HomePage() {
           <IndustryList />
         </div>
       </section>
-    </>
+    </div>
   );
 }
