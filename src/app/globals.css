@@ -1,0 +1,648 @@
+@import "tailwindcss";
+
+@theme {
+  --color-*: initial;
+  --color-oat: #fbfaf6;
+  --color-sage: #e3ece6;
+  --color-ink: #14211f;
+  --color-ink-soft: #4a5a56;
+  --color-line: #d5ddd5;
+  --color-control: #6c7b75;
+  --color-forest: #0b3b36;
+  --color-forest-soft: #bfd6d1;
+  --color-connect: #5a9c87;
+  --color-alert: #9c2f1f;
+
+  --text-*: initial;
+  --text-xs: 0.8125rem;
+  --text-sm: 0.9375rem;
+  --text-sm--line-height: 1.45;
+  --text-base: 1rem;
+  --text-base--line-height: 1.5;
+  --text-lg: 1.125rem;
+  --text-lg--line-height: 1.5;
+  --text-xl: 1.375rem;
+  --text-xl--line-height: 1.3;
+  --text-2xl: 1.75rem;
+  --text-2xl--line-height: 1.2;
+  --text-3xl: clamp(1.875rem, 1.6rem + 1.2vw, 2.5rem);
+  --text-3xl--line-height: 1.12;
+  --text-4xl: clamp(2.25rem, 1.75rem + 2.2vw, 3.5rem);
+  --text-4xl--line-height: 1.08;
+  --text-5xl: clamp(2.375rem, 1.5rem + 3.6vw, 4.75rem);
+  --text-5xl--line-height: 1.04;
+}
+
+@theme inline {
+  --font-sans: var(--font-hanken), system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    font-size: max(100%, calc(100% + (100vw - 1440px) * 0.0067));
+    background: var(--color-oat);
+    color: var(--color-ink);
+    /* Room for the header above anything a link jumps to. */
+    scroll-padding-top: calc(var(--header-height) + 0.75rem);
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+  }
+
+  body {
+    min-height: 100dvh;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-weight: 600;
+    text-wrap: balance;
+  }
+
+  h1,
+  h2 {
+    letter-spacing: -0.02em;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  button {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 0.1875rem solid var(--focus, var(--color-forest));
+    outline-offset: 0.1875rem;
+  }
+}
+
+@layer components {
+  /* One left edge for every page, kept clear of notches. */
+  .page {
+    width: 100%;
+    max-width: 88rem;
+    margin-inline: auto;
+    padding-left: max(var(--gutter), env(safe-area-inset-left));
+    padding-right: max(var(--gutter), env(safe-area-inset-right));
+    --gutter: 1rem;
+
+    @media (min-width: 48rem) {
+      --gutter: 2rem;
+    }
+
+    @media (min-width: 80rem) {
+      --gutter: 3rem;
+    }
+  }
+
+  .link {
+    text-decoration: underline;
+    text-decoration-color: var(--color-control);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.25em;
+
+    &:hover {
+      text-decoration-color: currentColor;
+    }
+  }
+
+  .field {
+    min-height: 3rem;
+    padding-inline: 0.75rem;
+    background: var(--color-sage);
+    border: 1px solid var(--color-control);
+    border-radius: 0.75rem;
+    transition: border-color 150ms ease-in-out;
+
+    &:hover {
+      border-color: var(--color-ink);
+    }
+  }
+
+  select.field {
+    appearance: none;
+    padding-right: 2.25rem;
+    background: var(--color-sage)
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%2314211f' stroke-width='1.75'%3E%3Cpath d='m4 6 4 4 4-4'/%3E%3C/svg%3E")
+      no-repeat right 0.75rem center / 1rem;
+  }
+
+  /* Browsers that allow it show the choices in the site's own style. The others keep their own list. */
+  @supports (appearance: base-select) {
+    select.field,
+    select.field::picker(select) {
+      appearance: base-select;
+    }
+
+    select.field {
+      display: flex;
+      align-items: center;
+      white-space: nowrap;
+      overflow: hidden;
+      cursor: pointer;
+
+      &::picker-icon {
+        display: none;
+      }
+
+      &:open {
+        border-color: var(--color-forest);
+      }
+
+      &::picker(select) {
+        margin-block: 0.375rem;
+        padding: 0.375rem;
+        max-height: 32rem;
+        background: var(--color-oat);
+        border: 1px solid var(--color-line);
+        border-radius: 0.875rem;
+        box-shadow: 0 0.75rem 2rem rgb(20 33 31 / 0.16);
+      }
+
+      option {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        min-height: 2.75rem;
+        padding-inline: 0.75rem;
+        font-weight: 400;
+        border-radius: 0.5rem;
+
+        &:hover,
+        &:focus-visible {
+          background: var(--color-sage);
+          outline: none;
+        }
+
+        &:checked {
+          background: var(--color-forest-soft);
+          font-weight: 600;
+        }
+
+        &::checkmark {
+          order: 1;
+          margin-left: auto;
+          color: var(--color-forest);
+        }
+      }
+    }
+  }
+
+  /* The field and its button are one shape, with one focus ring around both. */
+  .search-box {
+    display: flex;
+    align-items: center;
+    background: var(--color-sage);
+    border: 1px solid var(--color-control);
+    border-radius: 0.75rem;
+
+    &:hover {
+      border-color: var(--color-ink);
+    }
+
+    &:has(input:focus-visible) {
+      border-color: var(--color-forest);
+      outline: 0.125rem solid var(--color-forest);
+      outline-offset: 0;
+    }
+  }
+
+  .site-header .search-box {
+    background: #1a4a44;
+    border-color: #7ba098;
+
+    &:hover,
+    &:has(input:focus-visible) {
+      border-color: var(--color-oat);
+      outline-color: var(--color-oat);
+    }
+  }
+
+  /* The browser draws this in its own blue. */
+  input::-webkit-search-cancel-button {
+    display: none;
+  }
+
+  .button-solid,
+  .button-line {
+    display: inline-flex;
+    min-height: 3rem;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding-inline: 1.25rem;
+    font-weight: 600;
+    border: 1px solid var(--color-forest);
+    border-radius: 0.75rem;
+  }
+
+  .button-solid {
+    background: var(--color-forest);
+    color: var(--color-oat);
+
+    &:hover,
+    &:active {
+      background: var(--color-ink);
+    }
+  }
+
+  .button-line {
+    color: var(--color-forest);
+
+    &:hover {
+      background: color-mix(in srgb, var(--color-forest-soft) 40%, transparent);
+    }
+
+    &:active {
+      background: var(--color-forest-soft);
+    }
+  }
+
+  /* Three greens, one for each kind of fix. */
+  [data-type="tool"] {
+    --type: #cfe2da;
+    --type-edge: #76998d;
+  }
+  [data-type="automate"] {
+    --type: var(--color-connect);
+  }
+  [data-type="ai"] {
+    --type: #0b3b36;
+  }
+
+  .type-fill {
+    background: var(--type);
+    box-shadow: inset 0 0 0 1px var(--type-edge, var(--type));
+    print-color-adjust: exact;
+  }
+
+  /* A row that opens. Its plus becomes a minus. */
+  summary::-webkit-details-marker {
+    display: none;
+  }
+
+  details[open] > summary .expand-upright,
+  [aria-expanded="true"] .expand-upright {
+    display: none;
+  }
+
+  /* The bar runs along the edge of its pop-up, with no strip behind it. */
+  .scroll-area {
+    min-height: 0;
+    overflow: hidden auto;
+    overscroll-behavior: contain;
+    scrollbar-width: thin;
+    scrollbar-color: #9db0a9 transparent;
+  }
+
+  /* Shown for a moment after opening a link to one problem. */
+  .problem-row {
+    position: relative;
+    isolation: isolate;
+
+    &::before {
+      content: "";
+      position: absolute;
+      inset: 0 -0.75rem;
+      z-index: -1;
+      background: color-mix(in srgb, var(--color-forest-soft) 45%, transparent);
+      border-radius: 0.75rem;
+      opacity: 0;
+      transition: opacity 300ms ease-in-out;
+    }
+
+    &[data-highlight]::before {
+      opacity: 1;
+    }
+  }
+}
+
+:root {
+  --header-height: 3.5rem;
+  --menu-height: 7.5rem;
+  /* The phone tabs, with room for the bar that some phones draw over the bottom edge. */
+  --tabs-height: calc(4rem + max(0.875rem, env(safe-area-inset-bottom)));
+
+  @media (min-width: 64rem) {
+    --header-height: 4.5rem;
+  }
+}
+
+/* Slides away while scrolling down and back on the way up, always solid. Keyboard focus brings it back. */
+.site-header {
+  transition: translate var(--header-time) var(--ease-glide);
+}
+
+:root[data-header="away"] .site-header:not(:has(:focus-visible)) {
+  translate: 0 -100%;
+}
+
+/* The phone menu waits behind the header, then slides out while the page moves down by the same amount. */
+.menu-panel {
+  position: absolute;
+  inset: 100% 0 auto;
+  z-index: -1;
+  height: var(--menu-height);
+  background: var(--color-forest);
+  visibility: hidden;
+  translate: 0 -100%;
+  transition:
+    translate var(--header-time) var(--ease-glide),
+    visibility 0s var(--header-time);
+
+  :root[data-menu="open"] & {
+    visibility: visible;
+    translate: 0 0;
+    transition-delay: 0s;
+  }
+}
+
+.menu-shade {
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  background: rgb(20 33 31 / 0.4);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 200ms ease-in-out;
+
+  :root[data-menu="open"] & {
+    opacity: 1;
+    pointer-events: auto;
+  }
+}
+
+/* Three lines that become a cross. */
+.menu-icon {
+  position: relative;
+  width: 1.375rem;
+  height: 1rem;
+
+  > span {
+    position: absolute;
+    inset: calc(50% - 0.0625rem) 0 auto;
+    height: 0.125rem;
+    background: currentColor;
+    border-radius: 1rem;
+    transition:
+      translate 220ms var(--ease-glide),
+      rotate 220ms var(--ease-glide),
+      opacity 120ms ease-in-out;
+
+    &:first-child {
+      translate: 0 -0.4375rem;
+    }
+
+    &:last-child {
+      translate: 0 0.4375rem;
+    }
+  }
+
+  [aria-expanded="true"] > & > span {
+    translate: 0 0;
+
+    &:first-child {
+      rotate: 45deg;
+    }
+
+    &:nth-child(2) {
+      opacity: 0;
+    }
+
+    &:last-child {
+      rotate: -45deg;
+    }
+  }
+}
+
+body > :is(main, footer) {
+  transition: translate var(--header-time) var(--ease-glide);
+
+  @media (max-width: 63.99rem) {
+    :root[data-menu="open"] & {
+      translate: 0 var(--menu-height);
+    }
+  }
+}
+
+.loading-bar {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 40;
+  height: 0.1875rem;
+  background: var(--color-connect);
+  transform-origin: left;
+  animation: fill 12s cubic-bezier(0.1, 0.7, 0.2, 1) both;
+
+  &[data-done] {
+    animation: leave 220ms ease-in-out both;
+  }
+}
+
+.suggestions {
+  box-shadow: 0 0.75rem 2rem rgb(20 33 31 / 0.2);
+}
+
+.opening {
+  animation: appear 1ms 150ms both;
+}
+
+/*
+ * The scroll bar has its place on every page, short or long. While a dialog is open the page
+ * cannot scroll, but that place stays, dimmed like the page beside it, so nothing shifts.
+ */
+:root {
+  overflow-y: scroll;
+  transition: background-color 180ms ease-in-out;
+
+  &:has(dialog[open]) {
+    overflow: hidden;
+    scrollbar-gutter: stable;
+    background: #939792;
+  }
+}
+
+body {
+  background: var(--color-oat);
+}
+
+/* The 404 page: the whole screen is the header's green. */
+body:has([data-lost]) {
+  background: var(--color-forest);
+
+  > main {
+    display: grid;
+    align-items: center;
+  }
+
+  > footer {
+    color: var(--color-forest-soft);
+
+    > p {
+      border-color: rgb(251 250 246 / 0.15);
+    }
+  }
+}
+
+dialog::backdrop {
+  background: rgb(20 33 31 / 0.45);
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 16mm;
+  }
+
+  html {
+    font-size: 10.5pt;
+  }
+
+  html,
+  body {
+    background: none;
+  }
+
+  .page {
+    max-width: none;
+    padding-inline: 0;
+  }
+
+}
+
+/*
+ * Motion. Each one explains a change, and only transform, opacity, clip-path and small
+ * blurs move. Exits are quicker than entrances, and nothing here can block a tap.
+ */
+:root {
+  --header-time: 300ms;
+  --ease-glide: cubic-bezier(0.45, 0.05, 0.15, 1);
+  --ease-move: cubic-bezier(0.4, 0, 0.1, 1);
+  --ease-settle: cubic-bezier(0.3, 1.3, 0.5, 1);
+  --ease-spring: linear(0, 0.35 12%, 0.78 26%, 1.02 40%, 1.05 50%, 1.02 66%, 0.995 82%, 1);
+}
+
+/* Dialogs and the phone sheet. With less motion they only fade. */
+.modal {
+  opacity: 0;
+  transition:
+    opacity 120ms ease-in-out,
+    scale 180ms var(--ease-move),
+    translate 200ms var(--ease-move),
+    overlay 200ms allow-discrete,
+    display 200ms allow-discrete;
+
+  &::backdrop {
+    opacity: 0;
+    transition:
+      opacity 180ms ease-in-out,
+      overlay 200ms allow-discrete,
+      display 200ms allow-discrete;
+  }
+
+  &:not([open]),
+  &:not([open])::backdrop {
+    pointer-events: none;
+  }
+
+  &[open],
+  &[open]::backdrop {
+    opacity: 1;
+  }
+}
+
+@starting-style {
+  .modal[open],
+  .modal[open]::backdrop {
+    opacity: 0;
+  }
+}
+
+/* More of the sheet below it, seen when it is pulled up past its place. */
+.sheet {
+  @media (max-width: 63.99rem) {
+    box-shadow: 0 6rem 0 var(--color-oat);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-header,
+  .menu-panel,
+  .menu-icon > span,
+  body > :is(main, footer) {
+    transition: none;
+  }
+
+  .loading-bar {
+    scale: 1;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  .modal:not([open]) {
+    scale: 0.92;
+  }
+
+  .modal[open] {
+    transition-duration: 180ms, 260ms, 300ms, 300ms, 300ms;
+  }
+
+  /* On phones the sheet rises from the bottom edge and goes back down to it. */
+  @media (max-width: 63.99rem) {
+  .sheet:not([open]) {
+    translate: 0 calc(100% - 3.5rem);
+    transition-delay: 90ms, 0ms, 0ms, 0ms, 0ms;
+    transition-duration: 110ms, 200ms, 200ms, 200ms, 200ms;
+  }
+
+  .sheet[open] {
+    translate: 0 0;
+    transition-timing-function: ease-in-out, var(--ease-move), var(--ease-spring), ease, ease;
+    transition-duration: 120ms, 260ms, 350ms, 300ms, 300ms;
+  }
+
+  .sheet[data-dragging] {
+    transition: none;
+  }
+  }
+
+  @starting-style {
+    .modal[open] {
+      scale: 0.92;
+    }
+
+    @media (max-width: 63.99rem) {
+      .sheet[open] {
+        translate: 0 calc(100% - 3.5rem);
+      }
+    }
+  }
+}
+
+@keyframes appear {
+  from {
+    visibility: hidden;
+  }
+}
+
+/* Never reaches the end by itself, because nobody knows how long the page will take. */
+@keyframes fill {
+  from {
+    scale: 0.05 1;
+  }
+  to {
+    scale: 0.92 1;
+  }
+}
+
+@keyframes leave {
+  to {
+    opacity: 0;
+  }
+}
