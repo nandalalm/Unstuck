@@ -1,0 +1,2274 @@
+{
+  "meta": {
+    "name": "Unstuck",
+    "title": "250 everyday business problems, and the simplest fix for each",
+    "date": "December 2026",
+    "basis": "These are common patterns in small and mid-size businesses.",
+    "author": {
+      "name": "Nandalal M",
+      "role": "Full-Stack Developer",
+      "city": "Calicut",
+      "email": "nandalalm1729@gmail.com",
+      "portfolio": "https://nandalal.vercel.app/",
+      "github": "https://github.com/nandalalm",
+      "linkedin": "https://www.linkedin.com/in/nandalalm/"
+    }
+  },
+  "solutionTypes": [
+    {
+      "id": "tool",
+      "name": "Simple tool",
+      "description": "A small form, page or app that does this one job."
+    },
+    {
+      "id": "automate",
+      "name": "Automate",
+      "description": "Data that is already there sets off a report, a message or an order."
+    },
+    {
+      "id": "ai",
+      "name": "Use AI",
+      "description": "AI reads, drafts or predicts. A person checks the result."
+    }
+  ],
+  "sharedTools": [
+    {
+      "id": "document-checker-and-bill-reader",
+      "name": "Document checker and bill reader"
+    },
+    {
+      "id": "win-back-and-repeat-visit-reminders",
+      "name": "Win-back and repeat-visit reminders"
+    },
+    {
+      "id": "enquiry-and-follow-up-tracker",
+      "name": "Enquiry and follow-up tracker"
+    },
+    {
+      "id": "payment-and-claims-reminders",
+      "name": "Payment and claims reminders"
+    },
+    {
+      "id": "feedback-and-complaint-desk",
+      "name": "Feedback and complaint desk"
+    },
+    {
+      "id": "stock-alerts",
+      "name": "Stock alerts"
+    },
+    {
+      "id": "owners-daily-summary",
+      "name": "Owner's daily summary"
+    },
+    {
+      "id": "staff-training-library",
+      "name": "Staff training library"
+    },
+    {
+      "id": "booking-and-reminders",
+      "name": "Booking and reminders"
+    },
+    {
+      "id": "quote-builder",
+      "name": "Quote builder"
+    },
+    {
+      "id": "job-and-order-status",
+      "name": "Job and order status"
+    },
+    {
+      "id": "renewal-and-service-calendar",
+      "name": "Renewal and service calendar"
+    }
+  ],
+  "rules": [
+    {
+      "title": "Keep a person in charge",
+      "text": "AI can prepare the work. People approve prices, payments and promises."
+    },
+    {
+      "title": "Measure one number",
+      "text": "Record it before the change and again after it, so the result is clear."
+    }
+  ],
+  "industries": [
+    {
+      "number": 2,
+      "slug": "textile",
+      "name": "Textile and fashion retail",
+      "shortName": "Textile",
+      "lead": "Money sits on the shelves here. The gains come from selling the right stock sooner and bringing buyers back.",
+      "areas": [
+        {
+          "slug": "stock-and-operations",
+          "name": "Stock and operations",
+          "problems": [
+            {
+              "id": "2.3.2",
+              "problem": "Slow-selling cloth is noticed too late, then sold at half price.",
+              "solution": "Spots slow designs in the first weeks, emails the supplier to stop repeats, and moves or marks down the rest.",
+              "type": "automate",
+              "sharedTool": "stock-alerts"
+            },
+            {
+              "id": "2.3.1",
+              "problem": "Stock in the shop never matches the computer.",
+              "solution": "Barcode counts of one section a day instead of one large yearly count.",
+              "type": "tool",
+              "sharedTool": null
+            },
+            {
+              "id": "2.3.3",
+              "problem": "One branch runs out while another has too much.",
+              "solution": "A weekly transfer list built from each branch's sales.",
+              "type": "tool",
+              "sharedTool": "stock-alerts"
+            },
+            {
+              "id": "2.3.4",
+              "problem": "Alteration orders are delayed or mixed up.",
+              "solution": "A numbered job slip with status and a WhatsApp message when ready.",
+              "type": "tool",
+              "sharedTool": "job-and-order-status"
+            },
+            {
+              "id": "2.3.5",
+              "problem": "Checking supplier parcels against paper bills is slow.",
+              "solution": "AI reads the bill into a checklist. Staff scan items and mark shortages.",
+              "type": "ai",
+              "sharedTool": "document-checker-and-bill-reader"
+            }
+          ]
+        },
+        {
+          "slug": "buying-and-design",
+          "name": "Buying and design",
+          "problems": [
+            {
+              "id": "2.4.3",
+              "problem": "Fast-selling designs run out before anyone orders again.",
+              "solution": "Spots designs selling faster than normal and prepares the supplier order while stock remains. The owner approves it.",
+              "type": "automate",
+              "sharedTool": "stock-alerts"
+            },
+            {
+              "id": "2.4.1",
+              "problem": "Buying depends on the owner's memory of last year.",
+              "solution": "A one-page report of last season by fabric, colour, size and price.",
+              "type": "automate",
+              "sharedTool": null
+            },
+            {
+              "id": "2.4.2",
+              "problem": "Nobody notes what customers asked for but could not find.",
+              "solution": "A one-tap \"asked but not available\" log at the counter.",
+              "type": "tool",
+              "sharedTool": null
+            },
+            {
+              "id": "2.4.4",
+              "problem": "Sizes are ordered by habit, not by what sells.",
+              "solution": "A size mix suggested from actual sales. The buyer approves it.",
+              "type": "ai",
+              "sharedTool": null
+            },
+            {
+              "id": "2.4.5",
+              "problem": "Cloth from some suppliers often does not sell.",
+              "solution": "Ranks suppliers by what sold at full price, returns and delays, and suggests who to buy less from.",
+              "type": "automate",
+              "sharedTool": null
+            }
+          ]
+        },
+        {
+          "slug": "showroom-sales",
+          "name": "Showroom sales",
+          "problems": [
+            {
+              "id": "2.1.1",
+              "problem": "Customers leave when their size is not on display.",
+              "solution": "Staff check size, colour and branch stock on a phone.",
+              "type": "tool",
+              "sharedTool": "stock-alerts"
+            },
+            {
+              "id": "2.1.2",
+              "problem": "Customers who send photos on WhatsApp wait hours for a reply.",
+              "solution": "A shared inbox with saved replies and a catalogue link.",
+              "type": "automate",
+              "sharedTool": "enquiry-and-follow-up-tracker"
+            },
+            {
+              "id": "2.1.3",
+              "problem": "Wedding groups visit once and nobody contacts them again.",
+              "solution": "A visit card with budget, event date and a timed follow-up reminder.",
+              "type": "tool",
+              "sharedTool": "enquiry-and-follow-up-tracker"
+            },
+            {
+              "id": "2.1.4",
+              "problem": "Popular sizes sell out and only the odd sizes are left.",
+              "solution": "Spots designs with missing sizes, gathers them at one branch or starts an offer while they still sell.",
+              "type": "automate",
+              "sharedTool": "stock-alerts"
+            },
+            {
+              "id": "2.1.5",
+              "problem": "The owner cannot tell who sells well and who only looks busy.",
+              "solution": "A daily view of bills, items per bill and value per salesperson.",
+              "type": "automate",
+              "sharedTool": "owners-daily-summary"
+            }
+          ]
+        },
+        {
+          "slug": "marketing-and-customer-relations",
+          "name": "Marketing and customer relations",
+          "problems": [
+            {
+              "id": "2.2.1",
+              "problem": "The same offer is sent to every customer.",
+              "solution": "Customer groups by purchase type, so each receives only relevant offers.",
+              "type": "automate",
+              "sharedTool": null
+            },
+            {
+              "id": "2.2.2",
+              "problem": "Product photos for social media take too long.",
+              "solution": "AI cleans backgrounds and drafts captions. Staff check colour accuracy.",
+              "type": "ai",
+              "sharedTool": null
+            },
+            {
+              "id": "2.2.3",
+              "problem": "Past wedding customers are forgotten.",
+              "solution": "Anniversary and festival messages from a dated customer list.",
+              "type": "automate",
+              "sharedTool": "win-back-and-repeat-visit-reminders"
+            },
+            {
+              "id": "2.2.4",
+              "problem": "New stock arrives and the right customers never hear about it.",
+              "solution": "Matches each new design to people who bought something similar, and sends them the photo on WhatsApp.",
+              "type": "automate",
+              "sharedTool": "win-back-and-repeat-visit-reminders"
+            },
+            {
+              "id": "2.2.5",
+              "problem": "Few customers come when a new collection arrives.",
+              "solution": "Early-access invitations with a reserved visit slot for top buyers.",
+              "type": "automate",
+              "sharedTool": "booking-and-reminders"
+            }
+          ]
+        },
+        {
+          "slug": "people-and-finance",
+          "name": "People and finance",
+          "problems": [
+            {
+              "id": "2.5.1",
+              "problem": "Staff incentives are worked out by hand and cause arguments.",
+              "solution": "An incentive sheet fed by billing data that each person can view.",
+              "type": "automate",
+              "sharedTool": null
+            },
+            {
+              "id": "2.5.2",
+              "problem": "Supplier payment dates are missed.",
+              "solution": "A payment calendar with alerts a week before each due date.",
+              "type": "automate",
+              "sharedTool": "payment-and-claims-reminders"
+            },
+            {
+              "id": "2.5.3",
+              "problem": "Supplier bills are due, but the money is stuck in unsold stock.",
+              "solution": "Compares coming bills with expected sales, warns weeks ahead and suggests which stock to clear first.",
+              "type": "ai",
+              "sharedTool": "payment-and-claims-reminders"
+            },
+            {
+              "id": "2.5.4",
+              "problem": "Discounts are given without control.",
+              "solution": "Discount limits by role, with a phone approval above the limit.",
+              "type": "tool",
+              "sharedTool": null
+            },
+            {
+              "id": "2.5.5",
+              "problem": "Branch figures arrive late in different formats.",
+              "solution": "One daily branch report sent to the owner in the same format.",
+              "type": "automate",
+              "sharedTool": "owners-daily-summary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 1,
+      "slug": "restaurants",
+      "name": "Restaurants and cafés",
+      "shortName": "Food",
+      "lead": "Margins are thin and the day moves fast, so small leaks in orders, stock and repeat visits add up quickly.",
+      "areas": [
+        {
+          "slug": "sales-and-orders",
+          "name": "Sales and orders",
+          "problems": [
+            {
+              "id": "1.1.1",
+              "problem": "Delivery apps take a large cut of every order.",
+              "solution": "QR menu and WhatsApp ordering for repeat customers, with online payment.",
+              "type": "automate",
+              "sharedTool": null
+            },
+            {
+              "id": "1.1.2",
+              "problem": "Phone orders are missed during the rush.",
+              "solution": "A missed call gets an instant WhatsApp reply with the menu and order link.",
+              "type": "automate",
+              "sharedTool": "enquiry-and-follow-up-tracker"
+            },
+            {
+              "id": "1.1.3",
+              "problem": "Tables are empty on slow days and full at weekends.",
+              "solution": "Spots slow days ahead from past bills, then sends regulars an offer for that day only.",
+              "type": "automate",
+              "sharedTool": "win-back-and-repeat-visit-reminders"
+            },
+            {
+              "id": "1.1.4",
+              "problem": "Party quotes are slow, and each one is priced differently.",
+              "solution": "A quote form that prices by menu and headcount in minutes.",
+              "type": "tool",
+              "sharedTool": "quote-builder"
+            },
+            {
+              "id": "1.1.5",
+              "problem": "Staff forget to suggest a drink or dessert.",
+              "solution": "The POS or QR menu suggests one matching add-on for each order.",
+              "type": "tool",
+              "sharedTool": null
+            }
+          ]
+        },
+        {
+          "slug": "marketing-and-regulars",
+          "name": "Marketing and regulars",
+          "problems": [
+            {
+              "id": "1.2.1",
+              "problem": "Regulars stop coming and nobody notices.",
+              "solution": "Spots guests who have gone quiet, and sends each one an offer on the dish they used to order.",
+              "type": "automate",
+              "sharedTool": "win-back-and-repeat-visit-reminders"
+            },
+            {
+              "id": "1.2.2",
+              "problem": "Google reviews go unanswered.",
+              "solution": "AI drafts a reply to each review. The manager edits and posts it.",
+              "type": "ai",
+              "sharedTool": null
+            },
+            {
+              "id": "1.2.3",
+              "problem": "Customers who ordered for a party are never contacted again.",
+              "solution": "Finds last year's big orders and messages each customer three weeks before the date.",
+              "type": "automate",
+              "sharedTool": "win-back-and-repeat-visit-reminders"
+            },
+            {
+              "id": "1.2.4",
+              "problem": "Nobody knows which offer brought people in.",
+              "solution": "A separate code for each offer, counted against bills every week.",
+              "type": "automate",
+              "sharedTool": null
+            },
+            {
+              "id": "1.2.5",
+              "problem": "The owner hears complaints only after a bad review.",
+              "solution": "A feedback link after the bill. Low ratings alert the owner at once.",
+              "type": "automate",
+              "sharedTool": "feedback-and-complaint-desk"
+            }
+          ]
+        },
+        {
+          "slug": "kitchen-and-stock",
+          "name": "Kitchen and stock",
+          "problems": [
+            {
+              "id": "1.3.1",
+              "problem": "Ingredients run out during busy hours.",
+              "solution": "A daily count on the phone, low-stock alerts and a ready purchase list.",
+              "type": "tool",
+              "sharedTool": "stock-alerts"
+            },
+            {
+              "id": "1.3.2",
+              "problem": "Food is wasted and the cost is never recorded.",
+              "solution": "A one-tap wastage log by item and reason, with a weekly cost total.",
+              "type": "tool",
+              "sharedTool": null
+            },
+            {
+              "id": "1.3.3",
+              "problem": "Suppliers raise prices and nobody notices.",
+              "solution": "AI reads supplier bills and flags every item whose price has changed.",
+              "type": "ai",
+              "sharedTool": "document-checker-and-bill-reader"
+            },
+            {
+              "id": "1.3.4",
+              "problem": "Food expires before anyone remembers to use it.",
+              "solution": "Spots it two days early and suggests a special to the chef that uses it up.",
+              "type": "ai",
+              "sharedTool": "stock-alerts"
+            },
+            {
+              "id": "1.3.5",
+              "problem": "The kitchen uses more chicken, oil and rice than it should.",
+              "solution": "Compares dishes sold with stock used, and asks the kitchen about the gap the same day.",
+              "type": "automate",
+              "sharedTool": "stock-alerts"
+            }
+          ]
+        },
+        {
+          "slug": "menu-development",
+          "name": "Menu development",
+          "problems": [
+            {
+              "id": "1.4.1",
+              "problem": "Best-selling dishes may earn very little.",
+              "solution": "A recipe costing sheet that shows the margin on every dish.",
+              "type": "tool",
+              "sharedTool": null
+            },
+            {
+              "id": "1.4.2",
+              "problem": "Ingredient prices rise but the menu price stays the same.",
+              "solution": "Works out each dish again when a supplier price changes, and sends the owner a new price to approve.",
+              "type": "automate",
+              "sharedTool": null
+            },
+            {
+              "id": "1.4.3",
+              "problem": "Dishes that few people order stay on the menu for years.",
+              "solution": "A monthly report ranking dishes by sales and margin together.",
+              "type": "automate",
+              "sharedTool": null
+            },
+            {
+              "id": "1.4.4",
+              "problem": "The kitchen guesses how much food to prepare each day.",
+              "solution": "A forecast from past sales, weekday and holidays. The chef adjusts it.",
+              "type": "ai",
+              "sharedTool": null
+            },
+            {
+              "id": "1.4.5",
+              "problem": "Only one cook knows the recipes.",
+              "solution": "Digital recipe cards with weights, photos and a short Malayalam video.",
+              "type": "tool",
+              "sharedTool": null
+            }
+          ]
+        },
+        {
+          "slug": "people-and-finance",
+          "name": "People and finance",
+          "problems": [
+            {
+              "id": "1.5.1",
+              "problem": "Too many staff on quiet days, too few on busy ones.",
+              "solution": "Predicts the week's orders and sends the manager a shift plan to approve.",
+              "type": "ai",
+              "sharedTool": null
+            },
+            {
+              "id": "1.5.2",
+              "problem": "Cash, UPI and card totals do not match at closing.",
+              "solution": "A closing sheet that compares all three and shows the difference.",
+              "type": "automate",
+              "sharedTool": null
+            },
+            {
+              "id": "1.5.3",
+              "problem": "It is hard to check if delivery apps paid the right amount.",
+              "solution": "A tool that matches payout reports to orders and lists missing money.",
+              "type": "tool",
+              "sharedTool": null
+            },
+            {
+              "id": "1.5.4",
+              "problem": "New staff learn by watching and repeat mistakes.",
+              "solution": "Short role-based videos with a five-question check.",
+              "type": "tool",
+              "sharedTool": "staff-training-library"
+            },
+            {
+              "id": "1.5.5",
+              "problem": "The owner learns the profit only when the accountant reports it.",
+              "solution": "A nightly WhatsApp summary of sales, purchases, wages and cash.",
+              "type": "automate",
+              "sharedTool": "owners-daily-summary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "slug": "travel",
+      "name": "Travel and tourism",
+      "shortName": "Travel",
+      "lead": "Trips are sold through quick, clear replies. Most of the work is repeated typing that a tool can prepare.",
+      "areas": [
+        {
+          "slug": "sales-and-enquiries",
+          "name": "Sales and enquiries",
+          "problems": [
+            {
+              "id": "3.1.1",
+              "problem": "Enquiries from calls, Instagram and WhatsApp get lost.",
+              "solution": "One enquiry list with an owner, a status and the next follow-up date.",
+              "type": "tool",
+              "sharedTool": "enquiry-and-follow-up-tracker"
+            },
+            {
+              "id": "3.1.2",
+              "problem": "Every quote and trip plan is typed from the start.",
+              "solution": "AI drafts it from saved packages and rates. Staff check every price.",
+              "type": "ai",
+              "sharedTool": "quote-builder"
+            },
+            {
+              "id": "3.1.3",
+              "problem": "Quotes are sent and then forgotten.",
+              "solution": "Reminders on day one, three and seven until the lead is closed.",
+              "type": "automate",
+              "sharedTool": "enquiry-and-follow-up-tracker"
+            },
+            {
+              "id": "3.1.4",
+              "problem": "Serious customers wait because every enquiry is treated the same.",
+              "solution": "Ranks enquiries by dates, budget and replies, and sends the best ones to a senior person first.",
+              "type": "ai",
+              "sharedTool": "enquiry-and-follow-up-tracker"
+            },
+            {
+              "id": "3.1.5",
+              "problem": "Customers cannot compare package options.",
+              "solution": "A single link that shows two or three options side by side.",
+              "type": "tool",
+              "sharedTool": null
+            }
+          ]
+        },
+        {
+          "slug": "marketing-and-customer-relations",
+          "name": "Marketing and customer relations",
+          "problems": [
+            {
+              "id": "3.2.1",
+              "problem": "Happy travellers never leave a review.",
+              "solution": "A review request sent two days after they return.",
+              "type": "automate",
+              "sharedTool": "feedback-and-complaint-desk"
+            },
+            {
+              "id": "3.2.2",
+              "problem": "Past customers are not contacted for the next trip.",
+              "solution": "A yearly message around their usual travel month.",
+              "type": "automate",
+              "sharedTool": "win-back-and-repeat-visit-reminders"
+            },
+            {
+              "id": "3.2.3",
+              "problem": "Old enquiries that never booked are forgotten.",
+              "solution": "When a price drops or a new package fits an old enquiry, prepares a message for staff to send.",
+              "type": "automate",
+              "sharedTool": "enquiry-and-follow-up-tracker"
+            },
+            {
+              "id": "3.2.4",
+              "problem": "Ad money is spent without knowing what sells.",
+              "solution": "Each ad gets its own link, traced through to confirmed bookings.",
+              "type": "tool",
+              "sharedTool": null
+            },
+            {
+              "id": "3.2.5",
+              "problem": "Referrals happen but are never rewarded.",
+              "solution": "A referral code with an automatic thank-you credit.",
+              "type": "automate",
+              "sharedTool": null
+            }
+          ]
+        },
+        {
+          "slug": "bookings-and-trip-operations",
+          "name": "Bookings and trip operations",
+          "problems": [
+            {
+              "id": "3.3.1",
+              "problem": "Passport and visa papers arrive in pieces.",
+              "solution": "A document checklist per traveller with automatic reminders.",
+              "type": "automate",
+              "sharedTool": "document-checker-and-bill-reader"
+            },
+            {
+              "id": "3.3.2",
+              "problem": "Passport details are typed by hand, with errors.",
+              "solution": "AI reads the scan and fills the form. Staff verify it before booking.",
+              "type": "ai",
+              "sharedTool": "document-checker-and-bill-reader"
+            },
+            {
+              "id": "3.3.3",
+              "problem": "Driver and hotel changes reach guests late.",
+              "solution": "A live trip page plus a WhatsApp alert for each change.",
+              "type": "tool",
+              "sharedTool": null
+            },
+            {
+              "id": "3.3.4",
+              "problem": "Nobody checks the passport expiry date until the last moment.",
+              "solution": "Checks each passport against the travel dates on booking day, and tells the traveller to renew.",
+              "type": "automate",
+              "sharedTool": "document-checker-and-bill-reader"
+            },
+            {
+              "id": "3.3.5",
+              "problem": "Hotel and cab confirmations get lost in email.",
+              "solution": "A trip board showing confirmed, pending and at-risk items.",
+              "type": "tool",
+              "sharedTool": "job-and-order-status"
+            }
+          ]
+        },
+        {
+          "slug": "package-development",
+          "name": "Package development",
+          "problems": [
+            {
+              "id": "3.4.1",
+              "problem": "Group tours leave with empty seats.",
+              "solution": "Spots tours filling slower than normal, offers them to matching past customers, or suggests joining two dates.",
+              "type": "automate",
+              "sharedTool": "win-back-and-repeat-visit-reminders"
+            },
+            {
+              "id": "3.4.2",
+              "problem": "Costs go up but the package price stays the same.",
+              "solution": "A costing sheet with rate expiry dates and alerts.",
+              "type": "automate",
+              "sharedTool": null
+            },
+            {
+              "id": "3.4.3",
+              "problem": "Feedback is collected but never used.",
+              "solution": "AI groups comments by hotel, driver and activity each month.",
+              "type": "ai",
+              "sharedTool": "feedback-and-complaint-desk"
+            },
+            {
+              "id": "3.4.4",
+              "problem": "Hotels are already full when the busy season starts.",
+              "solution": "Spots places with rising enquiries and prepares a request to hold rooms early.",
+              "type": "automate",
+              "sharedTool": null
+            },
+            {
+              "id": "3.4.5",
+              "problem": "Packages that lose money keep being sold.",
+              "solution": "Works out the margin after each trip, and holds the package until its price is corrected.",
+              "type": "automate",
+              "sharedTool": null
+            }
+          ]
+        },
+        {
+          "slug": "people-and-finance",
+          "name": "People and finance",
+          "problems": [
+            {
+              "id": "3.5.1",
+              "problem": "Balance payments are chased one by one.",
+              "solution": "A payment schedule with UPI links and polite reminders.",
+              "type": "automate",
+              "sharedTool": "payment-and-claims-reminders"
+            },
+            {
+              "id": "3.5.2",
+              "problem": "Supplier advances are difficult to track.",
+              "solution": "A ledger per trip with paid, due and refundable amounts.",
+              "type": "tool",
+              "sharedTool": null
+            },
+            {
+              "id": "3.5.3",
+              "problem": "Cancellation refunds cause arguments.",
+              "solution": "A calculator that applies the written policy and shows the working.",
+              "type": "tool",
+              "sharedTool": null
+            },
+            {
+              "id": "3.5.4",
+              "problem": "Hotels and cabs charge more than agreed, and nobody notices.",
+              "solution": "Compares each bill with the agreed rate, holds the wrong ones and drafts the email to the supplier.",
+              "type": "ai",
+              "sharedTool": "document-checker-and-bill-reader"
+            },
+            {
+              "id": "3.5.5",
+              "problem": "Commission owed by partners is never collected.",
+              "solution": "A monthly list of commission due against commission received.",
+              "type": "automate",
+              "sharedTool": "payment-and-claims-reminders"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "slug": "clinics",
+      "name": "Clinics and healthcare",
+      "shortName": "Clinic",
+      "lead": "The aim is less waiting and less paperwork. Medical decisions always stay with qualified staff.",
+      "areas": [
+        {
+          "slug": "appointments-and-enquiries",
+          "name": "Appointments and enquiries",
+          "problems": [
+            {
+              "id": "4.1.1",
+              "problem": "The phone line is busy every morning.",
+              "solution": "Online and WhatsApp booking alongside the phone line.",
+              "type": "automate",
+              "sharedTool": "booking-and-reminders"
+            },
+            {
+              "id": "4.1.2",
+              "problem": "Patients forget their appointments.",
+              "solution": "Reminders a day before, with confirm and reschedule buttons.",
+              "type": "automate",
+              "sharedTool": "booking-and-reminders"
+            },
+            {
+              "id": "4.1.3",
+              "problem": "Cancelled slots stay empty.",
+              "solution": "A waiting list that offers the free slot to the next patient.",
+              "type": "automate",
+              "sharedTool": "booking-and-reminders"
+            },
+            {
+              "id": "4.1.4",
+              "problem": "Patients ask fees and timings again and again.",
+              "solution": "Saved WhatsApp replies for approved, non-medical questions only.",
+              "type": "automate",
+              "sharedTool": null
+            },
+            {
+              "id": "4.1.5",
+              "problem": "One doctor is overbooked while another sits free.",
+              "solution": "Spots uneven days and offers patients an earlier time with another doctor in the same department.",
+              "type": "automate",
+              "sharedTool": "booking-and-reminders"
+            }
+          ]
+        },
+        {
+          "slug": "patient-relations",
+          "name": "Patient relations",
+          "problems": [
+            {
+              "id": "4.2.1",
+              "problem": "Patients wait without knowing how long.",
+              "solution": "A token system with live queue updates on the phone.",
+              "type": "tool",
+              "sharedTool": null
+            },
+            {
+              "id": "4.2.2",
+              "problem": "Patients miss their follow-up visits.",
+              "solution": "A due-date list and reminder, set by the doctor's instruction.",
+              "type": "automate",
+              "sharedTool": "win-back-and-repeat-visit-reminders"
+            },
+            {
+              "id": "4.2.3",
+              "problem": "Patients forget the instructions after the visit.",
+              "solution": "A printed or WhatsApp care sheet the doctor has approved.",
+              "type": "automate",
+              "sharedTool": null
+            },
+            {
+              "id": "4.2.4",
+              "problem": "Patients stop a treatment course halfway.",
+              "solution": "Spots missed sessions, such as physiotherapy or dental visits, and gives the front desk a call list that day.",
+              "type": "automate",
+              "sharedTool": "win-back-and-repeat-visit-reminders"
+            },
+            {
+              "id": "4.2.5",
+              "problem": "The website gives outdated doctor timings.",
+              "solution": "One schedule that updates the website and the front desk together.",
+              "type": "tool",
+              "sharedTool": null
+            }
+          ]
+        },
+        {
+          "slug": "front-desk-and-operations",
+          "name": "Front desk and operations",
+          "problems": [
+            {
+              "id": "4.3.1",
+              "problem": "New patients fill in the same details repeatedly.",
+              "solution": "One digital registration form with consent, reused at every visit.",
+              "type": "tool",
+              "sharedTool": null
+            },
+            {
+              "id": "4.3.2",
+              "problem": "Lab reports are searched for and handed over by hand.",
+              "solution": "Reports sent through a secure link after identity is confirmed.",
+              "type": "tool",
+              "sharedTool": null
+            },
+            {
+              "id": "4.3.3",
+              "problem": "Some medicines expire while others run out.",
+              "solution": "Spots slow stock early enough to return it, and prepares the order for fast items.",
+              "type": "automate",
+              "sharedTool": "stock-alerts"
+            },
+            {
+              "id": "4.3.4",
+              "problem": "Equipment is serviced only after it breaks down.",
+              "solution": "A service calendar with alerts and stored certificates.",
+              "type": "tool",
+              "sharedTool": "renewal-and-service-calendar"
+            },
+            {
+              "id": "4.3.5",
+              "problem": "Insurance papers are returned for missing items.",
+              "solution": "A checklist per insurer that must be complete before sending.",
+              "type": "tool",
+              "sharedTool": "document-checker-and-bill-reader"
+            }
+          ]
+        },
+        {
+          "slug": "service-improvement",
+          "name": "Service improvement",
+          "problems": [
+            {
+              "id": "4.4.1",
+              "problem": "Nobody knows where patients lose the most time.",
+              "solution": "Time stamps at registration, consultation, billing and exit.",
+              "type": "automate",
+              "sharedTool": null
+            },
+            {
+              "id": "4.4.2",
+              "problem": "Nobody counts the tests sent to outside labs.",
+              "solution": "Counts what is sent out each month and shows which ones are worth offering in the clinic.",
+              "type": "automate",
+              "sharedTool": null
+            },
+            {
+              "id": "4.4.3",
+              "problem": "Feedback forms are never read.",
+              "solution": "AI groups comments without names. A manager reviews the themes.",
+              "type": "ai",
+              "sharedTool": "feedback-and-complaint-desk"
+            },
+            {
+              "id": "4.4.4",
+              "problem": "Each shift does things differently.",
+              "solution": "Approved step-by-step procedures with version dates.",
+              "type": "tool",
+              "sharedTool": null
+            },
+            {
+              "id": "4.4.5",
+              "problem": "Patient education takes up consultation time.",
+              "solution": "Short videos by the clinic's own doctors for common topics.",
+              "type": "tool",
+              "sharedTool": null
+            }
+          ]
+        },
+        {
+          "slug": "people-and-finance",
+          "name": "People and finance",
+          "problems": [
+            {
+              "id": "4.5.1",
+              "problem": "Some treatments are never added to the bill.",
+              "solution": "Compares treatment notes with the bill before the patient leaves, and alerts the billing desk.",
+              "type": "automate",
+              "sharedTool": null
+            },
+            {
+              "id": "4.5.2",
+              "problem": "Consultant payments take days to calculate.",
+              "solution": "A payout sheet built from billing data and agreed shares.",
+              "type": "automate",
+              "sharedTool": null
+            },
+            {
+              "id": "4.5.3",
+              "problem": "Unpaid bills are found at month end.",
+              "solution": "A daily list of pending bills by patient and insurer.",
+              "type": "automate",
+              "sharedTool": "payment-and-claims-reminders"
+            },
+            {
+              "id": "4.5.4",
+              "problem": "Licence and certificate renewals are missed.",
+              "solution": "A renewal calendar with alerts at 60, 30 and 7 days.",
+              "type": "automate",
+              "sharedTool": "renewal-and-service-calendar"
+            },
+            {
+              "id": "4.5.5",
+              "problem": "Staff share one login to patient records.",
+              "solution": "Separate logins with limited access and an activity record.",
+              "type": "tool",
+              "sharedTool": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "slug": "education",
+      "name": "Education and training",
+      "shortName": "School",
+      "lead": "Admissions depend on follow-up, and results depend on noticing early when a student falls behind.",
+      "areas": [
+        {
+          "slug": "admissions",
+          "name": "Admissions",
+          "problems": [
+            {
+              "id": "5.1.1",
+              "problem": "Enquiries are written in notebooks and forgotten.",
+              "solution": "An admission tracker with stages, notes and the next call date.",
+              "type": "tool",
+              "sharedTool": "enquiry-and-follow-up-tracker"
+            },
+            {
+              "id": "5.1.2",
+              "problem": "Counsellors repeat fees and course details all day.",
+              "solution": "A WhatsApp menu for fees, syllabus, batches and location.",
+              "type": "automate",
+              "sharedTool": null
+            },
+            {
+              "id": "5.1.3",
+              "problem": "Demo class visitors are not contacted again.",
+              "solution": "A message the same day and a call reminder for the next.",
+              "type": "automate",
+              "sharedTool": "enquiry-and-follow-up-tracker"
+            },
+            {
+              "id": "5.1.4",
+              "problem": "Application documents arrive incomplete.",
+              "solution": "An upload link with a checklist and automatic reminders.",
+              "type": "tool",
+              "sharedTool": "document-checker-and-bill-reader"
+            },
+            {
+              "id": "5.1.5",
+              "problem": "One batch is full while another runs half empty.",
+              "solution": "Spots batches filling slowly, messages matching enquiries, or suggests joining two batches.",
+              "type": "automate",
+              "sharedTool": "enquiry-and-follow-up-tracker"
+            }
+          ]
+        },
+        {
+          "slug": "marketing-and-parent-relations",
+          "name": "Marketing and parent relations",
+          "problems": [
+            {
+              "id": "5.2.1",
+              "problem": "Good student results are never used in advertising.",
+              "solution": "A consent form and template that produce a success story quickly.",
+              "type": "tool",
+              "sharedTool": null
+            },
+            {
+              "id": "5.2.2",
+              "problem": "Parents hear about problems too late.",
+              "solution": "A weekly WhatsApp note on attendance, marks and homework.",
+              "type": "automate",
+              "sharedTool": null
+            },
+            {
+              "id": "5.2.3",
+              "problem": "Old students are never asked to refer friends.",
+              "solution": "An alumni list with a referral link after each result day.",
+              "type": "automate",
+              "sharedTool": "win-back-and-repeat-visit-reminders"
+            },
+            {
+              "id": "5.2.4",
+              "problem": "All ads lead to the same general page.",
+              "solution": "One simple page for each course, with its own enquiry form.",
+              "type": "tool",
+              "sharedTool": null
+            },
+            {
+              "id": "5.2.5",
+              "problem": "Students finish one course and leave.",
+              "solution": "Spots students near the end and sends parents the right next course before the last month.",
+              "type": "automate",
+              "sharedTool": "win-back-and-repeat-visit-reminders"
+            }
+          ]
+        },
+        {
+          "slug": "classes-and-operations",
+          "name": "Classes and operations",
+          "problems": [
+            {
+              "id": "5.3.1",
+              "problem": "Attendance is taken on paper and entered later.",
+              "solution": "Phone attendance with an instant absence message to parents.",
+              "type": "tool",
+              "sharedTool": null
+            },
+            {
+              "id": "5.3.2",
+              "problem": "A weak student is noticed only after the exam.",
+              "solution": "Spots falling marks by topic, sends practice work and books a doubt class.",
+              "type": "automate",
+              "sharedTool": null
+            },
+            {
+              "id": "5.3.3",
+              "problem": "Notes and recordings are scattered across groups.",
+              "solution": "A student app or portal arranged by subject and lesson.",
+              "type": "tool",
+              "sharedTool": null
+            },
+            {
+              "id": "5.3.4",
+              "problem": "Teachers spend evenings marking simple tests.",
+              "solution": "Online objective tests with automatic marks.",
+              "type": "tool",
+              "sharedTool": null
+            },
+            {
+              "id": "5.3.5",
+              "problem": "The same doubts are answered many times.",
+              "solution": "AI drafts answers from the institute's own notes. Teachers approve them.",
+              "type": "ai",
+              "sharedTool": null
+            }
+          ]
+        },
+        {
+          "slug": "course-development",
+          "name": "Course development",
+          "problems": [
+            {
+              "id": "5.4.1",
+              "problem": "A batch loses money and nobody notices.",
+              "solution": "Compares fees, teacher cost and drop-outs for each batch, and suggests fixing, joining or closing it.",
+              "type": "automate",
+              "sharedTool": "owners-daily-summary"
+            },
+            {
+              "id": "5.4.2",
+              "problem": "Nobody sees which topics most students find hard.",
+              "solution": "A topic-wise report from test results.",
+              "type": "automate",
+              "sharedTool": null
+            },
+            {
+              "id": "5.4.3",
+              "problem": "Question papers take hours to prepare.",
+              "solution": "AI suggests questions by topic and level. A teacher checks each one.",
+              "type": "ai",
+              "sharedTool": null
+            },
+            {
+              "id": "5.4.4",
+              "problem": "New courses are launched without knowing demand.",
+              "solution": "An interest form and paid pilot batch before full launch.",
+              "type": "tool",
+              "sharedTool": null
+            },
+            {
+              "id": "5.4.5",
+              "problem": "Teaching quality depends on one good teacher.",
+              "solution": "Shared lesson plans with examples, slides and common mistakes.",
+              "type": "tool",
+              "sharedTool": "staff-training-library"
+            }
+          ]
+        },
+        {
+          "slug": "people-and-finance",
+          "name": "People and finance",
+          "problems": [
+            {
+              "id": "5.5.1",
+              "problem": "Fee reminders are awkward and manual.",
+              "solution": "Scheduled reminders with a UPI link and a receipt.",
+              "type": "automate",
+              "sharedTool": "payment-and-claims-reminders"
+            },
+            {
+              "id": "5.5.2",
+              "problem": "Instalment plans are tracked in Excel.",
+              "solution": "A fee ledger that shows paid, due and overdue per student.",
+              "type": "tool",
+              "sharedTool": "payment-and-claims-reminders"
+            },
+            {
+              "id": "5.5.3",
+              "problem": "The same families pay late every term.",
+              "solution": "Spots the pattern early and offers a smaller instalment plan before the due date.",
+              "type": "automate",
+              "sharedTool": "payment-and-claims-reminders"
+            },
+            {
+              "id": "5.5.4",
+              "problem": "Nobody notices a student losing interest until they leave.",
+              "solution": "Spots absence, falling marks and unpaid fees together, and books a call with the parent.",
+              "type": "ai",
+              "sharedTool": null
+            },
+            {
+              "id": "5.5.5",
+              "problem": "The owner cannot compare branches or batches.",
+              "solution": "A weekly report of admissions, fees, attendance and results.",
+              "type": "automate",
+              "sharedTool": "owners-daily-summary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "slug": "real-estate",
+      "name": "Real estate and construction",
+      "shortName": "Realty",
+      "lead": "Each sale is large and slow. A missed follow-up or a wrong site quantity can cost more than any software.",
+      "areas": [
+        {
+          "slug": "property-sales",
+          "name": "Property sales",
+          "problems": [
+            {
+              "id": "6.1.1",
+              "problem": "People who enquire online are called hours later.",
+              "solution": "Leads reach one list instantly, with an alert to the assigned person.",
+              "type": "automate",
+              "sharedTool": "enquiry-and-follow-up-tracker"
+            },
+            {
+              "id": "6.1.2",
+              "problem": "Buyers receive properties that do not match.",
+              "solution": "A filter by budget, area and type that creates a shortlist link.",
+              "type": "tool",
+              "sharedTool": null
+            },
+            {
+              "id": "6.1.3",
+              "problem": "Site visits are cancelled at the last minute.",
+              "solution": "A confirmation, a map link and a reminder on the visit day.",
+              "type": "automate",
+              "sharedTool": "booking-and-reminders"
+            },
+            {
+              "id": "6.1.4",
+              "problem": "Two people sell the same unit.",
+              "solution": "A live unit board showing available, held, booked and sold.",
+              "type": "tool",
+              "sharedTool": null
+            },
+            {
+              "id": "6.1.5",
+              "problem": "Some flats stay unsold while others go in days.",
+              "solution": "Spots slow units by floor, facing and price, and sends them to buyers whose needs match.",
+              "type": "automate",
+              "sharedTool": "enquiry-and-follow-up-tracker"
+            }
+          ]
+        },
+        {
+          "slug": "marketing-and-buyer-relations",
+          "name": "Marketing and buyer relations",
+          "problems": [
+            {
+              "id": "6.2.1",
+              "problem": "Buyers keep asking how much work is finished.",
+              "solution": "A monthly photo update sent to every buyer in the project.",
+              "type": "automate",
+              "sharedTool": null
+            },
+            {
+              "id": "6.2.2",
+              "problem": "Listings take too long to write.",
+              "solution": "AI drafts from a fact sheet. Staff verify area, price and approvals.",
+              "type": "ai",
+              "sharedTool": null
+            },
+            {
+              "id": "6.2.3",
+              "problem": "Ads bring many calls but few buyers.",
+              "solution": "Follows each lead to the booking, and suggests each week where to move the money.",
+              "type": "automate",
+              "sharedTool": null
+            },
+            {
+              "id": "6.2.4",
+              "problem": "Handover complaints are lost in calls.",
+              "solution": "A snag list with photos, a due date and buyer sign-off.",
+              "type": "tool",
+              "sharedTool": "feedback-and-complaint-desk"
+            },
+            {
+              "id": "6.2.5",
+              "problem": "Previous buyers are not asked for referrals.",
+              "solution": "A yearly check-in message with a clear referral offer.",
+              "type": "automate",
+              "sharedTool": "win-back-and-repeat-visit-reminders"
+            }
+          ]
+        },
+        {
+          "slug": "site-operations",
+          "name": "Site operations",
+          "problems": [
+            {
+              "id": "6.3.1",
+              "problem": "Daily site reports come as scattered photos.",
+              "solution": "A two-minute site form for work done, labour, material and photos.",
+              "type": "tool",
+              "sharedTool": "owners-daily-summary"
+            },
+            {
+              "id": "6.3.2",
+              "problem": "Material arrives late and work stops.",
+              "solution": "A weekly requirement list linked to the work schedule.",
+              "type": "tool",
+              "sharedTool": "stock-alerts"
+            },
+            {
+              "id": "6.3.3",
+              "problem": "Material leaves the site without a record.",
+              "solution": "Entry and exit slips on the phone, with photos.",
+              "type": "tool",
+              "sharedTool": null
+            },
+            {
+              "id": "6.3.4",
+              "problem": "Workers use an old drawing.",
+              "solution": "One drawing folder with a QR code at site showing the latest version.",
+              "type": "tool",
+              "sharedTool": null
+            },
+            {
+              "id": "6.3.5",
+              "problem": "More cement and steel is used than the work needs.",
+              "solution": "Compares material used with work measured, and alerts the engineer when the gap grows.",
+              "type": "automate",
+              "sharedTool": "stock-alerts"
+            }
+          ]
+        },
+        {
+          "slug": "planning-and-design",
+          "name": "Planning and design",
+          "problems": [
+            {
+              "id": "6.4.1",
+              "problem": "Each engineer gives a different estimate.",
+              "solution": "A standard estimate template with one dated rate list.",
+              "type": "tool",
+              "sharedTool": "quote-builder"
+            },
+            {
+              "id": "6.4.2",
+              "problem": "Client design changes are agreed verbally.",
+              "solution": "A change form with cost, delay and client approval.",
+              "type": "tool",
+              "sharedTool": null
+            },
+            {
+              "id": "6.4.3",
+              "problem": "Costs from past projects are not used to plan new ones.",
+              "solution": "A library of actual cost per square foot by project type.",
+              "type": "automate",
+              "sharedTool": null
+            },
+            {
+              "id": "6.4.4",
+              "problem": "New projects repeat the flat sizes that sold slowly.",
+              "solution": "Ranks sizes and layouts by how fast they sold, and gives the architect a suggested mix.",
+              "type": "automate",
+              "sharedTool": null
+            },
+            {
+              "id": "6.4.5",
+              "problem": "Tender and contract papers are slow to review.",
+              "solution": "AI lists dates, penalties and requirements for a person to verify.",
+              "type": "ai",
+              "sharedTool": "document-checker-and-bill-reader"
+            }
+          ]
+        },
+        {
+          "slug": "people-and-finance",
+          "name": "People and finance",
+          "problems": [
+            {
+              "id": "6.5.1",
+              "problem": "Contractor bills do not match work completed.",
+              "solution": "Bills linked to measured work and approved quantities.",
+              "type": "tool",
+              "sharedTool": null
+            },
+            {
+              "id": "6.5.2",
+              "problem": "Buyer instalments are chased by phone.",
+              "solution": "A stage-wise payment schedule with letters and reminders.",
+              "type": "automate",
+              "sharedTool": "payment-and-claims-reminders"
+            },
+            {
+              "id": "6.5.3",
+              "problem": "A project goes over budget and nobody sees it until the end.",
+              "solution": "Compares money spent with work done every week, and warns which item is running over.",
+              "type": "automate",
+              "sharedTool": "owners-daily-summary"
+            },
+            {
+              "id": "6.5.4",
+              "problem": "Site cash expenses arrive without bills.",
+              "solution": "An expense form with bill photo, limit and approval.",
+              "type": "tool",
+              "sharedTool": "document-checker-and-bill-reader"
+            },
+            {
+              "id": "6.5.5",
+              "problem": "Permits and insurance expire unnoticed.",
+              "solution": "A document calendar with alerts for every project.",
+              "type": "automate",
+              "sharedTool": "renewal-and-service-calendar"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "slug": "supermarkets",
+      "name": "Supermarkets and retail",
+      "shortName": "Retail",
+      "lead": "Thousands of small items hide the problems. The best tools point staff to the few that need attention today.",
+      "areas": [
+        {
+          "slug": "store-sales",
+          "name": "Store sales",
+          "problems": [
+            {
+              "id": "7.1.1",
+              "problem": "Home delivery orders come as long WhatsApp messages.",
+              "solution": "AI turns the message into an order list. Staff confirm it with the customer.",
+              "type": "ai",
+              "sharedTool": null
+            },
+            {
+              "id": "7.1.2",
+              "problem": "Customers do not find what they need and leave.",
+              "solution": "A counter log of missing items, reviewed each week.",
+              "type": "tool",
+              "sharedTool": null
+            },
+            {
+              "id": "7.1.3",
+              "problem": "An item is in stock but missing from the shelf.",
+              "solution": "Spots a fast item that suddenly stops selling, and asks staff to check the shelf.",
+              "type": "automate",
+              "sharedTool": "stock-alerts"
+            },
+            {
+              "id": "7.1.4",
+              "problem": "Monthly grocery lists are typed again each time.",
+              "solution": "A saved list that customers repeat with one message.",
+              "type": "automate",
+              "sharedTool": null
+            },
+            {
+              "id": "7.1.5",
+              "problem": "Bulk buyers wait for a price.",
+              "solution": "A simple price tool by quantity and customer type.",
+              "type": "tool",
+              "sharedTool": "quote-builder"
+            }
+          ]
+        },
+        {
+          "slug": "marketing-and-customer-relations",
+          "name": "Marketing and customer relations",
+          "problems": [
+            {
+              "id": "7.2.1",
+              "problem": "Offers bring crowds but may lose money.",
+              "solution": "A before-and-after report on sales and margin for each offer.",
+              "type": "automate",
+              "sharedTool": null
+            },
+            {
+              "id": "7.2.2",
+              "problem": "Regular customers feel no benefit in returning.",
+              "solution": "Phone-number loyalty through the billing software.",
+              "type": "tool",
+              "sharedTool": null
+            },
+            {
+              "id": "7.2.3",
+              "problem": "Regular customers start buying some items elsewhere.",
+              "solution": "Spots what each regular has stopped buying, and sends an offer on that item.",
+              "type": "automate",
+              "sharedTool": "win-back-and-repeat-visit-reminders"
+            },
+            {
+              "id": "7.2.4",
+              "problem": "Customers who stop buying go unnoticed.",
+              "solution": "A monthly list of lost regulars with a reason to call.",
+              "type": "automate",
+              "sharedTool": "win-back-and-repeat-visit-reminders"
+            },
+            {
+              "id": "7.2.5",
+              "problem": "Delivery complaints reach the wrong person.",
+              "solution": "One WhatsApp number that creates and assigns a complaint.",
+              "type": "automate",
+              "sharedTool": "feedback-and-complaint-desk"
+            }
+          ]
+        },
+        {
+          "slug": "stock-and-operations",
+          "name": "Stock and operations",
+          "problems": [
+            {
+              "id": "7.3.1",
+              "problem": "Products expire on the shelf.",
+              "solution": "Spots them weeks early, then marks them down, offers them to regulars or asks the supplier to take them back.",
+              "type": "automate",
+              "sharedTool": "stock-alerts"
+            },
+            {
+              "id": "7.3.2",
+              "problem": "Fast items go out of stock at weekends.",
+              "solution": "Spots items selling faster than usual, and prepares the supplier order before Friday.",
+              "type": "automate",
+              "sharedTool": "stock-alerts"
+            },
+            {
+              "id": "7.3.3",
+              "problem": "Shelf and billing prices differ.",
+              "solution": "A list of labels to replace whenever a price changes.",
+              "type": "automate",
+              "sharedTool": null
+            },
+            {
+              "id": "7.3.4",
+              "problem": "Nobody asks why stock is damaged or missing.",
+              "solution": "A loss log by reason, with weekly review by section.",
+              "type": "tool",
+              "sharedTool": null
+            },
+            {
+              "id": "7.3.5",
+              "problem": "Goods entry from supplier bills takes hours.",
+              "solution": "AI reads the bill. Staff check quantity, tax and price.",
+              "type": "ai",
+              "sharedTool": "document-checker-and-bill-reader"
+            }
+          ]
+        },
+        {
+          "slug": "range-and-planning",
+          "name": "Range and planning",
+          "problems": [
+            {
+              "id": "7.4.1",
+              "problem": "Shelf space is given without checking what sells.",
+              "solution": "A report of sales and margin per shelf section.",
+              "type": "automate",
+              "sharedTool": null
+            },
+            {
+              "id": "7.4.2",
+              "problem": "New products stay even when they do not sell.",
+              "solution": "A 60-day trial with a keep or remove date.",
+              "type": "tool",
+              "sharedTool": null
+            },
+            {
+              "id": "7.4.3",
+              "problem": "The shop does not stock what local people want.",
+              "solution": "A short customer poll and missing-item data by area.",
+              "type": "automate",
+              "sharedTool": null
+            },
+            {
+              "id": "7.4.4",
+              "problem": "Festival buying is based on guesswork.",
+              "solution": "Last three years of festival sales on one planning sheet.",
+              "type": "tool",
+              "sharedTool": null
+            },
+            {
+              "id": "7.4.5",
+              "problem": "Vegetables, milk and bread are wasted one day and run out the next.",
+              "solution": "Predicts tomorrow's need from the day, season and festivals, and prepares the morning order.",
+              "type": "ai",
+              "sharedTool": "stock-alerts"
+            }
+          ]
+        },
+        {
+          "slug": "people-and-finance",
+          "name": "People and finance",
+          "problems": [
+            {
+              "id": "7.5.1",
+              "problem": "Money owed by suppliers for returns is forgotten.",
+              "solution": "A list of returns and claims until each credit is received.",
+              "type": "automate",
+              "sharedTool": "payment-and-claims-reminders"
+            },
+            {
+              "id": "7.5.2",
+              "problem": "Shifts do not match busy hours.",
+              "solution": "A roster planned from hourly billing data.",
+              "type": "tool",
+              "sharedTool": null
+            },
+            {
+              "id": "7.5.3",
+              "problem": "Cashier shortages cause arguments.",
+              "solution": "A shift closing form with counted cash and a supervisor check.",
+              "type": "tool",
+              "sharedTool": null
+            },
+            {
+              "id": "7.5.4",
+              "problem": "Cancelled bills and refunds can hide theft.",
+              "solution": "Spots unusual cancellations and refunds by counter, and sends those bills to the owner.",
+              "type": "automate",
+              "sharedTool": "owners-daily-summary"
+            },
+            {
+              "id": "7.5.5",
+              "problem": "The owner must visit to know what happened.",
+              "solution": "A nightly summary of sales, margin, stock-outs and shortages.",
+              "type": "automate",
+              "sharedTool": "owners-daily-summary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "slug": "distribution",
+      "name": "Wholesale and distribution",
+      "shortName": "Trade",
+      "lead": "Sales happen out in the field, where the office cannot see them.",
+      "areas": [
+        {
+          "slug": "field-sales-and-crm",
+          "name": "Field sales and CRM",
+          "problems": [
+            {
+              "id": "8.1.1",
+              "problem": "Managers do not know what happened on each visit.",
+              "solution": "A phone tracker for visits, orders, results and next steps.",
+              "type": "tool",
+              "sharedTool": "enquiry-and-follow-up-tracker"
+            },
+            {
+              "id": "8.1.2",
+              "problem": "Salespeople write reports at night from memory.",
+              "solution": "A voice note that AI turns into a visit report for approval.",
+              "type": "ai",
+              "sharedTool": null
+            },
+            {
+              "id": "8.1.3",
+              "problem": "Some shops are visited often and others never.",
+              "solution": "A weekly route plan that shows overdue shops first.",
+              "type": "tool",
+              "sharedTool": null
+            },
+            {
+              "id": "8.1.4",
+              "problem": "Orders are phoned in and typed again.",
+              "solution": "An order app with stock, price and credit limit visible.",
+              "type": "tool",
+              "sharedTool": "stock-alerts"
+            },
+            {
+              "id": "8.1.5",
+              "problem": "Shops buy a few products and are never told about the others.",
+              "solution": "Compares each shop with similar shops, and gives the salesperson one product to suggest at the next visit.",
+              "type": "ai",
+              "sharedTool": null
+            }
+          ]
+        },
+        {
+          "slug": "marketing-and-dealer-relations",
+          "name": "Marketing and dealer relations",
+          "problems": [
+            {
+              "id": "8.2.1",
+              "problem": "Dealers do not know about current schemes.",
+              "solution": "A monthly WhatsApp scheme card with a read list.",
+              "type": "automate",
+              "sharedTool": null
+            },
+            {
+              "id": "8.2.2",
+              "problem": "Dealers call to ask for order status.",
+              "solution": "A WhatsApp status reply linked to the dispatch record.",
+              "type": "automate",
+              "sharedTool": "job-and-order-status"
+            },
+            {
+              "id": "8.2.3",
+              "problem": "A dealer's falling orders are noticed too late.",
+              "solution": "Spots the drop, and puts a visit on the salesperson's list with what the dealer stopped buying.",
+              "type": "automate",
+              "sharedTool": "win-back-and-repeat-visit-reminders"
+            },
+            {
+              "id": "8.2.4",
+              "problem": "Dealers run out before they place the next order.",
+              "solution": "Learns each dealer's usual order gap, and sends a filled-in order on WhatsApp to confirm.",
+              "type": "automate",
+              "sharedTool": "win-back-and-repeat-visit-reminders"
+            },
+            {
+              "id": "8.2.5",
+              "problem": "Catalogues are outdated on the day they are printed.",
+              "solution": "One online catalogue that updates from the product list.",
+              "type": "tool",
+              "sharedTool": null
+            }
+          ]
+        },
+        {
+          "slug": "warehouse-and-dispatch",
+          "name": "Warehouse and dispatch",
+          "problems": [
+            {
+              "id": "8.3.1",
+              "problem": "The wrong item or quantity is packed.",
+              "solution": "Barcode checks at packing before the invoice is closed.",
+              "type": "tool",
+              "sharedTool": null
+            },
+            {
+              "id": "8.3.2",
+              "problem": "Delivery routes are planned by habit.",
+              "solution": "Route planning by area, load and promised time.",
+              "type": "tool",
+              "sharedTool": null
+            },
+            {
+              "id": "8.3.3",
+              "problem": "Proof of delivery is lost.",
+              "solution": "Phone signature and photo attached to the invoice.",
+              "type": "tool",
+              "sharedTool": null
+            },
+            {
+              "id": "8.3.4",
+              "problem": "Stock expires in the warehouse before it is sold.",
+              "solution": "Spots it months ahead, offers it to dealers who sell it fast, and starts the claim with the company.",
+              "type": "automate",
+              "sharedTool": "stock-alerts"
+            },
+            {
+              "id": "8.3.5",
+              "problem": "Returns pile up without a decision.",
+              "solution": "A return slip with reason, condition and deadline.",
+              "type": "tool",
+              "sharedTool": null
+            }
+          ]
+        },
+        {
+          "slug": "product-and-market-planning",
+          "name": "Product and market planning",
+          "problems": [
+            {
+              "id": "8.4.1",
+              "problem": "Territories are divided unfairly.",
+              "solution": "A map of dealers, sales and visits by area.",
+              "type": "tool",
+              "sharedTool": null
+            },
+            {
+              "id": "8.4.2",
+              "problem": "Nobody knows the real prices competitors charge.",
+              "solution": "A field form for price, photo, shop and date.",
+              "type": "tool",
+              "sharedTool": null
+            },
+            {
+              "id": "8.4.3",
+              "problem": "Fast products run short while slow ones fill the warehouse.",
+              "solution": "Predicts demand by product, prepares orders for fast ones and stops orders for slow ones.",
+              "type": "ai",
+              "sharedTool": "stock-alerts"
+            },
+            {
+              "id": "8.4.4",
+              "problem": "Stock sold to dealers is not selling in the shops.",
+              "solution": "Spots dealers whose shelves are still full, holds the next load and moves the extra stock.",
+              "type": "automate",
+              "sharedTool": "stock-alerts"
+            },
+            {
+              "id": "8.4.5",
+              "problem": "Customers who bring little profit are treated as the best ones.",
+              "solution": "A report of profit after discount, returns and delivery.",
+              "type": "automate",
+              "sharedTool": null
+            }
+          ]
+        },
+        {
+          "slug": "people-and-finance",
+          "name": "People and finance",
+          "problems": [
+            {
+              "id": "8.5.1",
+              "problem": "Dealers delay payment and staff avoid asking.",
+              "solution": "An overdue list by age with polite reminders and escalation.",
+              "type": "automate",
+              "sharedTool": "payment-and-claims-reminders"
+            },
+            {
+              "id": "8.5.2",
+              "problem": "Dealers over their credit limit still get goods.",
+              "solution": "Checks dues before dispatch, holds the order and asks the owner to approve it.",
+              "type": "automate",
+              "sharedTool": "payment-and-claims-reminders"
+            },
+            {
+              "id": "8.5.3",
+              "problem": "Travel claims take days to check.",
+              "solution": "Claims matched to visits, distance and bill photos.",
+              "type": "tool",
+              "sharedTool": "document-checker-and-bill-reader"
+            },
+            {
+              "id": "8.5.4",
+              "problem": "Scheme money from companies is never claimed.",
+              "solution": "A claims register with proof, due date and amount received.",
+              "type": "tool",
+              "sharedTool": "payment-and-claims-reminders"
+            },
+            {
+              "id": "8.5.5",
+              "problem": "Training does not change daily sales habits.",
+              "solution": "One weekly skill goal, checked against real call and visit data.",
+              "type": "tool",
+              "sharedTool": "staff-training-library"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "slug": "automobile",
+      "name": "Automobile sales and service",
+      "shortName": "Auto",
+      "lead": "The first sale starts a relationship that can last years. Service reminders and clear updates protect it.",
+      "areas": [
+        {
+          "slug": "vehicle-sales",
+          "name": "Vehicle sales",
+          "problems": [
+            {
+              "id": "9.1.1",
+              "problem": "Walk-in enquiries are not entered every day.",
+              "solution": "A 30-second phone form with a daily missing-entry check.",
+              "type": "tool",
+              "sharedTool": "enquiry-and-follow-up-tracker"
+            },
+            {
+              "id": "9.1.2",
+              "problem": "Some models and colours stand in the yard for months.",
+              "solution": "Spots vehicles close to 30 days, matches them to open enquiries and suggests an offer before interest adds up.",
+              "type": "automate",
+              "sharedTool": "stock-alerts"
+            },
+            {
+              "id": "9.1.3",
+              "problem": "On-road price quotes take too long.",
+              "solution": "A quote tool with current tax, insurance and accessory rates.",
+              "type": "tool",
+              "sharedTool": "quote-builder"
+            },
+            {
+              "id": "9.1.4",
+              "problem": "Each salesperson gives a different exchange price.",
+              "solution": "A standard inspection form with photos and manager approval.",
+              "type": "tool",
+              "sharedTool": null
+            },
+            {
+              "id": "9.1.5",
+              "problem": "Finance papers delay delivery.",
+              "solution": "A document checklist with status visible to the customer.",
+              "type": "automate",
+              "sharedTool": "document-checker-and-bill-reader"
+            }
+          ]
+        },
+        {
+          "slug": "marketing-and-customer-relations",
+          "name": "Marketing and customer relations",
+          "problems": [
+            {
+              "id": "9.2.1",
+              "problem": "Customers go elsewhere after free services end.",
+              "solution": "Reminders by date and kilometres, with a booking link.",
+              "type": "automate",
+              "sharedTool": "win-back-and-repeat-visit-reminders"
+            },
+            {
+              "id": "9.2.2",
+              "problem": "Insurance renewals are lost to other agents.",
+              "solution": "Spots renewals 45 days early, sends the quote and gives staff a call list of those who did not reply.",
+              "type": "automate",
+              "sharedTool": "renewal-and-service-calendar"
+            },
+            {
+              "id": "9.2.3",
+              "problem": "Service complaints appear online first.",
+              "solution": "A next-day check-in, with poor ratings sent to the manager.",
+              "type": "automate",
+              "sharedTool": "feedback-and-complaint-desk"
+            },
+            {
+              "id": "9.2.4",
+              "problem": "Used vehicle listings are incomplete.",
+              "solution": "A photo and details checklist. AI drafts the listing for approval.",
+              "type": "ai",
+              "sharedTool": null
+            },
+            {
+              "id": "9.2.5",
+              "problem": "Owners ready to change their vehicle go to another showroom.",
+              "solution": "Spots them by vehicle age, kilometres and loan end date, and sends an exchange offer.",
+              "type": "automate",
+              "sharedTool": "win-back-and-repeat-visit-reminders"
+            }
+          ]
+        },
+        {
+          "slug": "workshop-operations",
+          "name": "Workshop operations",
+          "problems": [
+            {
+              "id": "9.3.1",
+              "problem": "Customers call repeatedly for repair status.",
+              "solution": "WhatsApp updates at inspection, approval, repair and ready.",
+              "type": "automate",
+              "sharedTool": "job-and-order-status"
+            },
+            {
+              "id": "9.3.2",
+              "problem": "Extra work is done without clear approval.",
+              "solution": "A photo estimate that the customer approves on the phone.",
+              "type": "tool",
+              "sharedTool": "quote-builder"
+            },
+            {
+              "id": "9.3.3",
+              "problem": "Vehicles wait because a part is missing.",
+              "solution": "Parts checked and reserved when the service is booked.",
+              "type": "tool",
+              "sharedTool": "stock-alerts"
+            },
+            {
+              "id": "9.3.4",
+              "problem": "Common parts run out while slow parts fill the shelves.",
+              "solution": "Prepares orders for fast parts, and lists slow ones to return or sell.",
+              "type": "automate",
+              "sharedTool": "stock-alerts"
+            },
+            {
+              "id": "9.3.5",
+              "problem": "Job cards are handwritten and unclear.",
+              "solution": "Digital job cards with voice notes turned into text for checking.",
+              "type": "ai",
+              "sharedTool": null
+            }
+          ]
+        },
+        {
+          "slug": "service-development",
+          "name": "Service development",
+          "problems": [
+            {
+              "id": "9.4.1",
+              "problem": "The same faults keep coming back and nobody checks why.",
+              "solution": "A monthly list by model, fault, part and technician.",
+              "type": "automate",
+              "sharedTool": null
+            },
+            {
+              "id": "9.4.2",
+              "problem": "Repairs the customer postponed are never followed up.",
+              "solution": "Keeps every \"later\" from the job card, and sends a reminder with the price when it is due.",
+              "type": "automate",
+              "sharedTool": "renewal-and-service-calendar"
+            },
+            {
+              "id": "9.4.3",
+              "problem": "Nobody knows how many jobs the workshop can take.",
+              "solution": "A report of booked hours against available hours.",
+              "type": "automate",
+              "sharedTool": null
+            },
+            {
+              "id": "9.4.4",
+              "problem": "Repair knowledge stays with senior technicians.",
+              "solution": "A searchable library of past fixes with photos.",
+              "type": "tool",
+              "sharedTool": "staff-training-library"
+            },
+            {
+              "id": "9.4.5",
+              "problem": "New services such as EV care start without checking demand.",
+              "solution": "A customer interest form plus data on vehicles already served.",
+              "type": "tool",
+              "sharedTool": null
+            }
+          ]
+        },
+        {
+          "slug": "people-and-finance",
+          "name": "People and finance",
+          "problems": [
+            {
+              "id": "9.5.1",
+              "problem": "Warranty claims for parts are forgotten.",
+              "solution": "A warranty claim tracker with ageing and missing papers.",
+              "type": "tool",
+              "sharedTool": "payment-and-claims-reminders"
+            },
+            {
+              "id": "9.5.2",
+              "problem": "Technician incentives are unclear.",
+              "solution": "A monthly sheet of hours, quality and repeat jobs.",
+              "type": "automate",
+              "sharedTool": null
+            },
+            {
+              "id": "9.5.3",
+              "problem": "Parts and labour are used but never billed.",
+              "solution": "Compares the job card, parts issued and bill before the vehicle leaves.",
+              "type": "automate",
+              "sharedTool": null
+            },
+            {
+              "id": "9.5.4",
+              "problem": "Credit customers pay late.",
+              "solution": "Statements and reminders sent on a fixed schedule.",
+              "type": "automate",
+              "sharedTool": "payment-and-claims-reminders"
+            },
+            {
+              "id": "9.5.5",
+              "problem": "Sales and service figures sit in separate files.",
+              "solution": "One daily view of bookings, deliveries, jobs and collections.",
+              "type": "automate",
+              "sharedTool": "owners-daily-summary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "slug": "manufacturing",
+      "name": "Small and mid-size manufacturing",
+      "shortName": "Factory",
+      "lead": "Most factories already have the data on paper. Making it visible each day is often the first real improvement.",
+      "areas": [
+        {
+          "slug": "sales-and-orders",
+          "name": "Sales and orders",
+          "problems": [
+            {
+              "id": "10.1.1",
+              "problem": "Quotes depend on one person who knows the costs.",
+              "solution": "A costing tool with material, labour, wastage and margin.",
+              "type": "tool",
+              "sharedTool": "quote-builder"
+            },
+            {
+              "id": "10.1.2",
+              "problem": "Buyers call to ask when goods will be ready.",
+              "solution": "An order status link with production and dispatch stages.",
+              "type": "tool",
+              "sharedTool": "job-and-order-status"
+            },
+            {
+              "id": "10.1.3",
+              "problem": "Purchase orders are typed into the system by hand.",
+              "solution": "AI extracts items and dates. Staff approve the entry.",
+              "type": "ai",
+              "sharedTool": "document-checker-and-bill-reader"
+            },
+            {
+              "id": "10.1.4",
+              "problem": "Delivery dates are promised without checking the factory.",
+              "solution": "Checks machines, material and current orders, then suggests a date that can be kept.",
+              "type": "tool",
+              "sharedTool": "job-and-order-status"
+            },
+            {
+              "id": "10.1.5",
+              "problem": "Repeat buyers are not reminded to reorder.",
+              "solution": "Spots when a buyer is due, and sends a filled-in order to confirm.",
+              "type": "automate",
+              "sharedTool": "win-back-and-repeat-visit-reminders"
+            }
+          ]
+        },
+        {
+          "slug": "marketing-and-buyer-relations",
+          "name": "Marketing and buyer relations",
+          "problems": [
+            {
+              "id": "10.2.1",
+              "problem": "Product details are spread over many files.",
+              "solution": "One digital catalogue with specifications and certificates.",
+              "type": "tool",
+              "sharedTool": null
+            },
+            {
+              "id": "10.2.2",
+              "problem": "Trade fair contacts are never followed up.",
+              "solution": "A card scan into the enquiry list and a message within two days.",
+              "type": "ai",
+              "sharedTool": "enquiry-and-follow-up-tracker"
+            },
+            {
+              "id": "10.2.3",
+              "problem": "Nobody knows which batch a complaint is about.",
+              "solution": "A complaint form with batch number, photos and cause.",
+              "type": "tool",
+              "sharedTool": "feedback-and-complaint-desk"
+            },
+            {
+              "id": "10.2.4",
+              "problem": "A big buyer slowly orders less and nobody asks why.",
+              "solution": "Spots the drop by product, and alerts sales with that buyer's past delays and complaints.",
+              "type": "automate",
+              "sharedTool": "win-back-and-repeat-visit-reminders"
+            },
+            {
+              "id": "10.2.5",
+              "problem": "Sample requests are sent and forgotten.",
+              "solution": "A sample log with dispatch date and feedback reminder.",
+              "type": "tool",
+              "sharedTool": null
+            }
+          ]
+        },
+        {
+          "slug": "production-and-quality",
+          "name": "Production and quality",
+          "problems": [
+            {
+              "id": "10.3.1",
+              "problem": "The owner learns about low output the next day.",
+              "solution": "A live board of plan, output, rejects and stoppage by line.",
+              "type": "tool",
+              "sharedTool": "owners-daily-summary"
+            },
+            {
+              "id": "10.3.2",
+              "problem": "Machines break down in the middle of an order.",
+              "solution": "Spots rising stoppages or power use, and books the service before the breakdown.",
+              "type": "ai",
+              "sharedTool": "renewal-and-service-calendar"
+            },
+            {
+              "id": "10.3.3",
+              "problem": "Quality checks are filled in after the shift.",
+              "solution": "Phone checks at set times, with photo and limits.",
+              "type": "tool",
+              "sharedTool": null
+            },
+            {
+              "id": "10.3.4",
+              "problem": "The same defect returns every month.",
+              "solution": "A defect log ranked by cost, cause and machine.",
+              "type": "automate",
+              "sharedTool": null
+            },
+            {
+              "id": "10.3.5",
+              "problem": "Raw material shortages stop production.",
+              "solution": "Stock compared with the next two weeks of orders.",
+              "type": "automate",
+              "sharedTool": "stock-alerts"
+            }
+          ]
+        },
+        {
+          "slug": "randd-and-product-development",
+          "name": "R&D and product development",
+          "problems": [
+            {
+              "id": "10.4.1",
+              "problem": "Trial results stay in personal notebooks.",
+              "solution": "A trial record with formula, settings, photo and result.",
+              "type": "tool",
+              "sharedTool": null
+            },
+            {
+              "id": "10.4.2",
+              "problem": "Nobody is sure which sample version is the latest.",
+              "solution": "Version numbers with approval and the reason for change.",
+              "type": "tool",
+              "sharedTool": null
+            },
+            {
+              "id": "10.4.3",
+              "problem": "Product cost is known only after launch.",
+              "solution": "A target-cost sheet used from the first sample.",
+              "type": "tool",
+              "sharedTool": null
+            },
+            {
+              "id": "10.4.4",
+              "problem": "Customer requests do not reach the product team.",
+              "solution": "A monthly list of requests grouped by AI and reviewed by the team.",
+              "type": "ai",
+              "sharedTool": "feedback-and-complaint-desk"
+            },
+            {
+              "id": "10.4.5",
+              "problem": "The factory keeps making products that no longer sell.",
+              "solution": "Ranks products by sales, margin and machine time, and suggests which to stop, change or make more of.",
+              "type": "automate",
+              "sharedTool": null
+            }
+          ]
+        },
+        {
+          "slug": "people-and-finance",
+          "name": "People and finance",
+          "problems": [
+            {
+              "id": "10.5.1",
+              "problem": "Machine knowledge leaves with senior workers.",
+              "solution": "Short videos and step cards at each machine.",
+              "type": "tool",
+              "sharedTool": "staff-training-library"
+            },
+            {
+              "id": "10.5.2",
+              "problem": "Raw material prices rise, but old quotes stay the same.",
+              "solution": "Checks open quotes again when a price changes, and warns sales before the order is accepted.",
+              "type": "automate",
+              "sharedTool": "quote-builder"
+            },
+            {
+              "id": "10.5.3",
+              "problem": "Large customers hold payments for months.",
+              "solution": "An invoice ageing report with reminders and a dispute status.",
+              "type": "automate",
+              "sharedTool": "payment-and-claims-reminders"
+            },
+            {
+              "id": "10.5.4",
+              "problem": "One batch uses more material or power than the next.",
+              "solution": "Compares each batch with the normal amount, and alerts the supervisor the same day.",
+              "type": "automate",
+              "sharedTool": null
+            },
+            {
+              "id": "10.5.5",
+              "problem": "Safety incidents go unreported.",
+              "solution": "A simple QR form in the local language, with follow-up tracking.",
+              "type": "tool",
+              "sharedTool": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "title": "Reply to enquiries within an hour",
+      "text": "A study of US companies found that firms contacting a lead within an hour were nearly seven times as likely to have a meaningful conversation as those that waited an hour longer. It is from 2011, so treat it as direction, not a promise.",
+      "source": "Harvard Business Review",
+      "url": "https://hbr.org/2011/03/the-short-life-of-online-sales-leads"
+    },
+    {
+      "title": "Reminders do improve attendance",
+      "text": "A review of seven studies with 5,841 people found attendance about 14% higher with text reminders than with none. The evidence was rated moderate quality.",
+      "source": "Cochrane review, 2013",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6485985"
+    },
+    {
+      "title": "WhatsApp messages have a cost",
+      "text": "In India, a business number gets 1,000 free service replies a month, then pays about ₹0.115 each. Marketing messages cost about ₹0.86. GST and provider fees are extra.",
+      "source": "Nexteir, Meta rates from October 2026",
+      "url": "https://www.nexteir.com/insights/whatsapp-automation-cost-india"
+    },
+    {
+      "title": "Customer data needs care",
+      "text": "Most duties under India's data protection law start on 13 May 2027, including clear notice, consent and security. Small businesses are included, so customer lists should be built with permission from the first day.",
+      "source": "Round Robin, DPDP guide",
+      "url": "https://roundrobin.in/blog/dpdp-act-small-business/"
+    },
+    {
+      "title": "Payment terms have a legal limit",
+      "text": "Buyers must pay registered micro and small suppliers by the agreed date, which cannot be later than 45 days after acceptance. Payment reminders can refer to this politely.",
+      "source": "iPleaders, delayed payments",
+      "url": "https://blog.ipleaders.in/msme-samadhaan-delayed-payment-recovery/"
+    },
+    {
+      "title": "Billing tools must fit GST rules",
+      "text": "E-invoicing is required for business-to-business sales once yearly turnover has crossed ₹5 crore in any year since 2017-18. Check this before choosing billing software.",
+      "source": "GimBooks, e-invoice limit 2026",
+      "url": "https://www.gimbooks.com/blog/e-invoice-limit-in-india/"
+    }
+  ]
+}
