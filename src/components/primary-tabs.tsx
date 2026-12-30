@@ -42,7 +42,7 @@ function Tab({ href, current, label, icon }: TabProps) {
       <Link
         href={href}
         aria-current={current ? "page" : undefined}
-        className={`relative flex min-h-[calc(var(--tabs-height)-env(safe-area-inset-bottom))] flex-col items-center justify-center gap-1 text-sm -outline-offset-4 active:bg-oat/10 [&_svg]:size-5.5 ${
+        className={`relative flex min-h-15 flex-col items-center justify-center gap-0.5 text-sm -outline-offset-4 active:bg-oat/10 [&_svg]:size-5.5 ${
           current ? "font-semibold text-oat" : "text-forest-soft"
         }`}
       >
