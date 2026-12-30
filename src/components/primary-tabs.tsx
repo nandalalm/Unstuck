@@ -23,7 +23,7 @@ export function BottomTabs({ industries }: Props) {
   return (
     <nav
       aria-label={siteCopy.mainNav}
-      className="fixed inset-x-0 bottom-0 z-20 border-t border-line bg-sage pb-[calc(var(--tabs-height)-4rem)] lg:hidden print:hidden"
+      className="fixed inset-x-0 bottom-0 z-20 border-t border-oat/15 bg-forest pb-[env(safe-area-inset-bottom)] [--focus:var(--color-oat)] lg:hidden print:hidden"
     >
       <ul className="mx-auto grid max-w-xl grid-cols-3">
         <Tab href="/" current={current === "/"} label={siteCopy.nav.industries} icon={<GridIcon />} />
@@ -42,8 +42,8 @@ function Tab({ href, current, label, icon }: TabProps) {
       <Link
         href={href}
         aria-current={current ? "page" : undefined}
-        className={`relative flex min-h-16 flex-col items-center justify-center gap-1 text-sm -outline-offset-4 active:bg-forest-soft [&_svg]:size-5.5 ${
-          current ? "font-semibold text-forest" : "text-ink-soft"
+        className={`relative flex min-h-[calc(var(--tabs-height)-env(safe-area-inset-bottom))] flex-col items-center justify-center gap-1 text-sm -outline-offset-4 active:bg-oat/10 [&_svg]:size-5.5 ${
+          current ? "font-semibold text-oat" : "text-forest-soft"
         }`}
       >
         {icon}
