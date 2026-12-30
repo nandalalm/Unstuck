@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { siteCopy } from "@/content/copy";
+import { keepNearTop } from "./header-scroll";
 
 const links = [
   { href: "/ai", label: siteCopy.menu.ai },
@@ -24,7 +25,12 @@ export function PhoneMenu({ current }: { current: string }) {
     const close = () => setOpen(false);
 
     const onScroll = () => {
-      if (Math.abs(window.scrollY - start) > scrollSlack) close();
+      const moved = window.scrollY - start;
+      if (Math.abs(moved) <= scrollSlack) return;
+      close();
+      // A fast flick can end before React closes the menu, so the header is told at once.
+      delete root.dataset.menu;
+      if (moved > 0 && window.scrollY >= keepNearTop) root.dataset.header = "away";
     };
     const onKey = (event: KeyboardEvent) => {
       if (event.key !== "Escape") return;

@@ -192,10 +192,11 @@ test.describe("the phone menu", () => {
     await expect(panel).toBeHidden();
   });
 
-  test("closes when the page is scrolled", async ({ page }) => {
+  test("closes when the page is scrolled, and one fast flick hides the header too", async ({ page }) => {
     await page.getByRole("button", { name: "Menu" }).click();
     await page.evaluate(() => window.scrollTo({ top: 300, behavior: "instant" }));
     await expect(page.getByRole("navigation", { name: "Menu" })).toBeHidden();
+    await expect.poll(() => page.locator(".site-header").evaluate((item) => item.getBoundingClientRect().bottom)).toBeLessThanOrEqual(0);
   });
 });
 

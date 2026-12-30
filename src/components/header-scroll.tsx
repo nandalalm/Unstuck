@@ -3,7 +3,7 @@
 import { useEffect } from "react";
 
 const step = 10;
-const keepNearTop = 80;
+export const keepNearTop = 80;
 
 /** Slides the header away while scrolling down and brings it back on the way up. The movement itself is in globals.css. */
 export function HeaderScroll() {
